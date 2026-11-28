@@ -1,0 +1,1306 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary - Template Clone</title>
+    <meta
+      name="description"
+      content="Clone fiel da página inicial do template Binary por TEMPLATED em Português do Brasil, com seções alternadas, menu off-canvas e formulário de contato integrado."
+    />
+    <meta property="og:title" content="Binary - Template Clone" />
+    <meta
+      property="og:description"
+      content="Clone fiel da página inicial do template Binary por TEMPLATED em Português do Brasil, com seções alternadas, menu off-canvas e formulário de contato integrado."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="min-h-screen bg-white text-[#444] font-['Lato',sans-serif]">
+      <!-- Header -->
+      <header
+        id="header"
+        class="fixed top-0 left-0 w-full h-[4.25em] max-lg:h-[44px] bg-[#1c1c1c] text-white/75 z-[10001] flex items-center justify-between px-5 md:px-8 shadow-md"
+      >
+        <a
+          href="#"
+          data-scroll-top="true"
+          aria-label="Início - Espaço reservado para logo"
+          class="flex items-center shrink-0 no-underline"
+        >
+          <div
+            class="w-36 h-7 md:w-48 md:h-10 border border-dashed border-white/30 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/45 hover:border-white/50 hover:text-white/70 transition-colors"
+          >
+            Logo
+          </div>
+        </a>
+
+        <nav class="flex items-center">
+          <button
+            type="button"
+            id="menu-open-btn"
+            class="flex items-center gap-2 text-white/75 hover:text-white transition-colors duration-200 cursor-pointer text-sm md:text-base font-normal tracking-wide pl-4 border-l border-white/20"
+            aria-label="Abrir Menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="w-5 h-5 text-white/80"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+            <span>Menu</span>
+          </button>
+        </nav>
+      </header>
+
+      <!-- Off-Canvas Menu Drawer -->
+      <div
+        id="menu-overlay"
+        class="fixed inset-0 bg-black/60 z-[10002] transition-opacity duration-300 opacity-0 pointer-events-none"
+      ></div>
+
+      <nav
+        id="menu"
+        class="fixed top-0 right-0 h-full w-[20em] max-w-[80vw] bg-[#1c1c1c] text-white z-[10003] p-8 md:p-12 overflow-y-auto transform transition-transform duration-500 ease-out shadow-2xl flex flex-col justify-between translate-x-full"
+      >
+        <div>
+          <div class="flex justify-end mb-6">
+            <button
+              type="button"
+              id="menu-close-btn"
+              class="text-white/60 hover:text-white transition-colors p-2 -mr-2 cursor-pointer"
+              aria-label="Fechar Menu"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-6 h-6"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <ul class="list-none p-0 m-0">
+            <li>
+              <a
+                href="#"
+                data-menu-top="true"
+                class="block text-white/90 hover:text-white text-lg py-3.5 border-t border-white/20 no-underline transition-colors tracking-wide"
+              >
+                Início
+              </a>
+            </li>
+            <li>
+              <a
+                href="#one"
+                data-menu-article="one"
+                class="block text-white/90 hover:text-white text-lg py-3.5 border-t border-white/20 no-underline transition-colors tracking-wide"
+              >
+                Artigos
+              </a>
+            </li>
+            <li>
+              <a
+                href="#elements"
+                data-menu-elements="true"
+                class="block text-white/90 hover:text-white text-lg py-3.5 border-t border-white/20 no-underline transition-colors tracking-wide"
+              >
+                Elementos
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                data-menu-scroll="contact"
+                class="block text-white/90 hover:text-white text-lg py-3.5 border-t border-b border-white/20 no-underline transition-colors tracking-wide"
+              >
+                Fale Conosco
+              </a>
+            </li>
+          </ul>
+
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <p class="text-xs uppercase tracking-widest text-white/40 mb-3 font-semibold">
+              Ir para publicação
+            </p>
+            <div class="grid grid-cols-2 gap-2 text-sm">
+              <button
+                type="button"
+                data-menu-scroll="one"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                1. Elegância e Clareza no Design Editorial
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="two"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                2. Experiências Digitais com Propósito
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="three"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                3. Arquitetura Visual e Equilíbrio
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="four"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                4. Composição Tipográfica e Espaço
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="five"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                5. Harmonia entre Imagem e Texto
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="six"
+                class="text-left text-white/70 hover:text-white py-1 transition-colors text-xs truncate cursor-pointer"
+              >
+                6. Soluções Criativas para a Web Moderna
+              </button>
+              <button
+                type="button"
+                data-menu-scroll="contact"
+                class="text-left text-[#1abc9c] hover:text-white py-1 transition-colors text-xs truncate font-semibold cursor-pointer"
+              >
+                7. Fale Conosco
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 text-xs text-white/40 border-t border-white/10 mt-8">
+          <p>© TEMPLATED. Modelo Binary.</p>
+        </div>
+      </nav>
+
+      <!-- Banner Hero -->
+      <section
+        id="banner"
+        class="relative w-full h-[calc(100svh-44px)] min-h-[540px] md:h-auto md:min-h-0 overflow-hidden bg-[#141414] text-white/75 text-center mt-[4.25em] max-lg:mt-[44px]"
+      >
+        <img
+          id="hero-img-0"
+          src="./assets/images/hero-1.png"
+          alt="Retrato jurídico com balança dourada"
+          referrerpolicy="no-referrer"
+          class="absolute inset-0 w-full h-full object-cover object-[85%_top] md:relative md:block md:h-auto md:object-center transition-opacity duration-1000 opacity-100"
+        />
+        <img
+          id="hero-img-1"
+          src="./assets/images/hero-2.png"
+          alt="Retrato jurídico com balança dourada"
+          referrerpolicy="no-referrer"
+          class="absolute inset-0 w-full h-full object-cover object-[85%_top] md:object-center transition-opacity duration-1000 opacity-0"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-black/25 via-black/30 to-black/80 md:from-black/50 md:via-black/40 md:to-black/60 pointer-events-none"
+          aria-hidden="true"
+        ></div>
+        <div class="absolute inset-0 z-10 flex items-end pb-12 md:items-center md:pb-0 justify-center px-5 sm:px-8 md:px-16">
+          <div class="max-w-4xl mx-auto">
+            <h1 class="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-light text-white leading-snug sm:leading-relaxed md:leading-[1.4] mb-6 sm:mb-8 md:mb-10 tracking-normal">
+              Excelência e Rigor na Advocacia
+              <br class="hidden sm:inline" />
+              e Assessoria Jurídica Estratégica
+            </h1>
+            <div>
+              <button
+                type="button"
+                data-scroll-target="one"
+                class="inline-block cursor-pointer font-bold uppercase tracking-wider text-xs sm:text-sm md:text-base text-white px-7 sm:px-8 md:px-10 py-3 md:py-3.5 border-2 border-white/30 hover:border-white hover:bg-white/10 transition-all duration-200"
+              >
+                Continuar
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auto-scrolling Logo Placeholder Bar -->
+      <section
+        aria-label="Espaços reservados para logos"
+        class="relative w-full overflow-hidden bg-[#1c1c1c] border-y border-white/10 py-4 md:py-5 select-none"
+      >
+        <div
+          class="pointer-events-none absolute inset-y-0 left-0 w-12 md:w-24 bg-gradient-to-r from-[#1c1c1c] to-transparent z-10"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute inset-y-0 right-0 w-12 md:w-24 bg-gradient-to-l from-[#1c1c1c] to-transparent z-10"
+          aria-hidden="true"
+        ></div>
+        <div class="animate-logo-marquee">
+          <div class="flex items-center gap-8 md:gap-12 pr-8 md:pr-12 shrink-0">
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+          </div>
+          <div aria-hidden="true" class="flex items-center gap-8 md:gap-12 pr-8 md:pr-12 shrink-0">
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+            <div class="w-36 h-10 md:w-44 md:h-12 border border-dashed border-white/25 bg-white/[0.04] flex items-center justify-center text-[10px] md:text-xs font-medium uppercase tracking-widest leading-none text-white/40 shrink-0">Logo</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The 6 Split Post Articles -->
+      <main>
+        <!-- Article 1 -->
+        <article
+          id="one"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #ffffff;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-2"
+            style="background-color: #1abc9c;"
+          >
+            <img
+              src="./assets/images/post-1.jpg"
+              alt="Elegância e Clareza no Design Editorial"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-1 text-left lg:text-right justify-end"
+            style="background-color: #ffffff;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#one"
+                    data-open-article="one"
+                    style="color: #1abc9c;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Elegância e Clareza no Design Editorial
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: #777777; border-top: 1px solid rgba(144, 144, 144, 0.25); border-bottom: 1px solid rgba(144, 144, 144, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#one"
+                    data-open-article="one"
+                    style="color: #1abc9c;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: #555555;">
+                O equilíbrio entre espaços vazios, tipografia marcante e fotografia autêntica cria uma experiência de leitura agradável e memorável. Cada seção foi projetada para conduzir o olhar do visitante com harmonia e fluidez natural.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="one"
+                  class="btn-read-more-light inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #1abc9c; box-shadow: inset 0 0 0 2px rgba(144, 144, 144, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 left-8">
+              <button
+                type="button"
+                disabled
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors opacity-30 cursor-not-allowed"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); border-bottom: none; color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="two"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article
+          id="two"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #1abc9c;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-1"
+            style="background-color: #1abc9c;"
+          >
+            <img
+              src="./assets/images/post-2.jpg"
+              alt="Experiências Digitais com Propósito"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-2 text-left justify-start"
+            style="background-color: #1abc9c;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#two"
+                    data-open-article="two"
+                    style="color: #ffffff;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Experiências Digitais com Propósito
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: rgba(255, 255, 255, 0.6); border-top: 1px solid rgba(255, 255, 255, 0.25); border-bottom: 1px solid rgba(255, 255, 255, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#two"
+                    data-open-article="two"
+                    style="color: #ffffff;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: rgba(255, 255, 255, 0.85);">
+                Projetos digitais ganham força quando combinam estética refinada com usabilidade transparente. Cores contrastantes e ritmos visuais alternados destacam o conteúdo essencial e engajam os visitantes em todos os dispositivos.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="two"
+                  class="btn-read-more-invert inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #ffffff; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 right-8">
+              <button
+                type="button"
+                data-scroll-target="one"
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); border-bottom: none; color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="three"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article
+          id="three"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #ffffff;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-2"
+            style="background-color: #3498db;"
+          >
+            <img
+              src="./assets/images/post-3.jpg"
+              alt="Arquitetura Visual e Equilíbrio"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-1 text-left lg:text-right justify-end"
+            style="background-color: #ffffff;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#three"
+                    data-open-article="three"
+                    style="color: #3498db;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Arquitetura Visual e Equilíbrio
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: #777777; border-top: 1px solid rgba(144, 144, 144, 0.25); border-bottom: 1px solid rgba(144, 144, 144, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#three"
+                    data-open-article="three"
+                    style="color: #3498db;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: #555555;">
+                A estrutura de blocos alternados permite uma narrativa fluida, onde cada artigo ganha seu próprio destaque visual. Linhas limpas e contrastes precisos elevam o nível de qualquer publicação online.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="three"
+                  class="btn-read-more-light inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #3498db; box-shadow: inset 0 0 0 2px rgba(144, 144, 144, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 left-8">
+              <button
+                type="button"
+                data-scroll-target="two"
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); border-bottom: none; color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="four"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 4 -->
+        <article
+          id="four"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #3498db;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-1"
+            style="background-color: #3498db;"
+          >
+            <img
+              src="./assets/images/post-4.jpg"
+              alt="Composição Tipográfica e Espaço"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-2 text-left justify-start"
+            style="background-color: #3498db;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#four"
+                    data-open-article="four"
+                    style="color: #ffffff;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Composição Tipográfica e Espaço
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: rgba(255, 255, 255, 0.6); border-top: 1px solid rgba(255, 255, 255, 0.25); border-bottom: 1px solid rgba(255, 255, 255, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#four"
+                    data-open-article="four"
+                    style="color: #ffffff;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: rgba(255, 255, 255, 0.85);">
+                A tipografia com a família Lato oferece leitura nítida e confortável em qualquer resolução. Elementos contornados e detalhes geométricos reforçam o aspecto contemporâneo do layout.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="four"
+                  class="btn-read-more-invert inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #ffffff; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 right-8">
+              <button
+                type="button"
+                data-scroll-target="three"
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); border-bottom: none; color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="five"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 5 -->
+        <article
+          id="five"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #ffffff;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-2"
+            style="background-color: #9b59b6;"
+          >
+            <img
+              src="./assets/images/post-5.jpg"
+              alt="Harmonia entre Imagem e Texto"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-1 text-left lg:text-right justify-end"
+            style="background-color: #ffffff;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#five"
+                    data-open-article="five"
+                    style="color: #9b59b6;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Harmonia entre Imagem e Texto
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: #777777; border-top: 1px solid rgba(144, 144, 144, 0.25); border-bottom: 1px solid rgba(144, 144, 144, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#five"
+                    data-open-article="five"
+                    style="color: #9b59b6;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: #555555;">
+                Fotografias de alta definição combinadas com seções de texto bem espaçadas criam uma cadência dinâmica. O resultado é um site que respira sofisticação e profissionalismo em cada detalhe.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="five"
+                  class="btn-read-more-light inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #9b59b6; box-shadow: inset 0 0 0 2px rgba(144, 144, 144, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 left-8">
+              <button
+                type="button"
+                data-scroll-target="four"
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); border-bottom: none; color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="six"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(144, 144, 144, 0.25); color: #555555;"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 6 -->
+        <article
+          id="six"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden"
+          style="background-color: #9b59b6;"
+        >
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-1"
+            style="background-color: #9b59b6;"
+          >
+            <img
+              src="./assets/images/post-6.jpg"
+              alt="Soluções Criativas para a Web Moderna"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <div
+            class="w-full lg:w-1/2 flex items-center relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-2 text-left justify-start"
+            style="background-color: #9b59b6;"
+          >
+            <div class="w-full max-w-xl">
+              <header class="mb-6">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2">
+                  <a
+                    href="#six"
+                    data-open-article="six"
+                    style="color: #ffffff;"
+                    class="hover:opacity-80 transition-opacity no-underline"
+                  >
+                    Soluções Criativas para a Web Moderna
+                  </a>
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm"
+                  style="color: rgba(255, 255, 255, 0.6); border-top: 1px solid rgba(255, 255, 255, 0.25); border-bottom: 1px solid rgba(255, 255, 255, 0.25);"
+                >
+                  Publicado há 3 dias por
+                  <a
+                    href="#six"
+                    data-open-article="six"
+                    style="color: #ffffff;"
+                    class="hover:underline"
+                  >Jane Doe</a>
+                </p>
+              </header>
+
+              <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: rgba(255, 255, 255, 0.85);">
+                Desenvolvido com tecnologias modernas e padrões acessíveis, o design responsivo se adapta naturalmente a smartphones, tablets e computadores de alta resolução sem perder sua essência.
+              </p>
+
+              <div>
+                <button
+                  type="button"
+                  data-open-article="six"
+                  class="btn-read-more-invert inline-block uppercase tracking-wider font-bold text-xs sm:text-sm px-7 py-3 transition-all duration-200 cursor-pointer"
+                  style="color: #ffffff; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25); background-color: transparent;"
+                >
+                  Ler Mais
+                </button>
+              </div>
+            </div>
+
+            <div class="hidden lg:flex flex-col absolute bottom-8 z-10 right-8">
+              <button
+                type="button"
+                data-scroll-target="five"
+                aria-label="Publicação anterior"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); border-bottom: none; color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                data-scroll-target="contact"
+                aria-label="Próxima publicação"
+                class="w-9 h-9 flex items-center justify-center transition-colors cursor-pointer hover:bg-black/5 dark:hover:bg-white/10"
+                style="border: 1px solid rgba(255, 255, 255, 0.25); color: rgba(255, 255, 255, 0.9);"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Section 7: Contact Form in matching Split-Screen style -->
+        <article
+          id="contact"
+          class="post flex flex-col lg:flex-row items-stretch min-h-[calc(100vh-4.25em)] relative overflow-hidden bg-[#222831] text-white"
+        >
+          <!-- Image Side (Right on Desktop, Top on Mobile) -->
+          <div
+            class="w-full lg:w-1/2 relative overflow-hidden order-1 lg:order-2"
+            style="background-color: #171d22;"
+          >
+            <img
+              src="./assets/images/contact.jpg"
+              alt="Atendimento Jurídico Especializado"
+              referrerpolicy="no-referrer"
+              class="block w-full h-auto lg:min-h-[calc(100vh-4.25em)] object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Form Content Side (Left on Desktop, Bottom on Mobile) -->
+          <div class="w-full lg:w-1/2 flex items-center justify-center lg:justify-end relative p-8 sm:p-12 md:p-16 lg:p-20 xl:p-24 order-2 lg:order-1 text-left">
+            <div class="w-full max-w-xl">
+              <header class="mb-8 text-center lg:text-center">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2 text-white">
+                  Fale Conosco
+                </h2>
+                <p
+                  class="italic py-2 my-3 text-sm text-white/60 inline-block w-full"
+                  style="border-top: 1px solid rgba(255, 255, 255, 0.25); border-bottom: 1px solid rgba(255, 255, 255, 0.25);"
+                >
+                  Envie sua mensagem e nossa equipe entrará em contato em breve
+                </p>
+              </header>
+
+              <div
+                id="form-success"
+                class="hidden bg-white/5 border border-white/20 p-8 rounded-sm my-6 text-center"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="w-12 h-12 text-[#1abc9c] mx-auto mb-4"
+                  aria-hidden="true"
+                >
+                  <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+                  <path d="m9 11 3 3L22 4" />
+                </svg>
+                <h3 class="text-xl font-bold text-white mb-2">Mensagem Enviada!</h3>
+                <p class="text-white/80 text-sm leading-relaxed mb-6">
+                  Obrigado pelo seu contato! Recebemos seus dados e responderemos o mais rápido possível.
+                </p>
+                <button
+                  type="button"
+                  id="form-reset-btn"
+                  class="inline-block uppercase tracking-wider font-bold text-xs px-6 py-2.5 border border-white/30 hover:border-white text-white transition-colors cursor-pointer"
+                >
+                  Enviar Outra Mensagem
+                </button>
+              </div>
+
+              <form id="contact-form" class="space-y-6" novalidate>
+                <div
+                  id="form-error"
+                  class="hidden bg-red-500/20 border border-red-500/40 text-red-200 text-xs px-4 py-2.5 rounded-sm"
+                ></div>
+
+                <!-- Nome -->
+                <div>
+                  <label
+                    for="formName"
+                    class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-2 flex items-center gap-1.5"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="w-3.5 h-3.5 text-[#1abc9c]"
+                      aria-hidden="true"
+                    >
+                      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                      <circle cx="12" cy="7" r="4" />
+                    </svg>
+                    <span>Nome Completo *</span>
+                  </label>
+                  <input
+                    id="formName"
+                    name="nome"
+                    type="text"
+                    placeholder="Ex: João da Silva"
+                    required
+                    class="w-full bg-white/5 border border-white/25 focus:border-[#1abc9c] focus:outline-none text-white px-4 py-3 text-sm placeholder:text-white/30 transition-colors"
+                  />
+                </div>
+
+                <!-- Telefone -->
+                <div>
+                  <label
+                    for="formPhone"
+                    class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-2 flex items-center gap-1.5"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="w-3.5 h-3.5 text-[#1abc9c]"
+                      aria-hidden="true"
+                    >
+                      <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                    </svg>
+                    <span>Telefone / WhatsApp *</span>
+                  </label>
+                  <input
+                    id="formPhone"
+                    name="telefone"
+                    type="tel"
+                    placeholder="(11) 98765-4321"
+                    maxlength="15"
+                    required
+                    class="w-full bg-white/5 border border-white/25 focus:border-[#1abc9c] focus:outline-none text-white px-4 py-3 text-sm placeholder:text-white/30 transition-colors"
+                  />
+                </div>
+
+                <!-- Mensagem -->
+                <div>
+                  <label
+                    for="formMessage"
+                    class="block text-xs font-bold uppercase tracking-wider text-white/70 mb-2 flex items-center gap-1.5"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="w-3.5 h-3.5 text-[#1abc9c]"
+                      aria-hidden="true"
+                    >
+                      <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+                    </svg>
+                    <span>Mensagem *</span>
+                  </label>
+                  <textarea
+                    id="formMessage"
+                    name="mensagem"
+                    rows="5"
+                    placeholder="Como podemos te ajudar?"
+                    required
+                    class="w-full bg-white/5 border border-white/25 focus:border-[#1abc9c] focus:outline-none text-white px-4 py-3 text-sm placeholder:text-white/30 transition-colors resize-y"
+                  ></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-2 text-center">
+                  <button
+                    type="submit"
+                    class="inline-flex items-center justify-center gap-2 uppercase tracking-wider font-bold text-xs sm:text-sm px-8 py-3.5 border-2 border-white/30 hover:border-white text-white hover:bg-white/10 transition-all duration-200 cursor-pointer"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="w-4 h-4"
+                      aria-hidden="true"
+                    >
+                      <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                      <path d="m21.854 2.147-10.94 10.939" />
+                    </svg>
+                    <span>Enviar Mensagem</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </article>
+      </main>
+
+      <!-- Footer -->
+      <footer id="footer" class="bg-[#1c1c1c] text-white/75 pt-16 pb-8 text-center px-4">
+        <ul class="flex items-center justify-center gap-6 list-none p-0 mb-8">
+          <li>
+            <button
+              type="button"
+              aria-label="Twitter"
+              class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white/70 hover:text-white hover:border-white transition-all duration-200 cursor-pointer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-5 h-5 fill-current"
+                aria-hidden="true"
+              >
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+              </svg>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Facebook"
+              class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white/70 hover:text-white hover:border-white transition-all duration-200 cursor-pointer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-5 h-5 fill-current"
+                aria-hidden="true"
+              >
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Instagram"
+              class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white/70 hover:text-white hover:border-white transition-all duration-200 cursor-pointer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-5 h-5"
+                aria-hidden="true"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </footer>
+
+      <!-- Read More / Article Modal -->
+      <div
+        id="article-modal"
+        class="hidden fixed inset-0 z-[10005] bg-black/75 flex items-center justify-center p-4 md:p-8"
+      >
+        <div
+          id="article-modal-card"
+          class="bg-white text-[#444] max-w-2xl w-full max-h-[90vh] overflow-y-auto rounded-sm shadow-2xl relative p-6 sm:p-10"
+        >
+          <button
+            type="button"
+            id="article-modal-close-x"
+            class="absolute top-5 right-5 text-neutral-500 hover:text-black p-1.5 rounded-full hover:bg-neutral-100 transition-colors cursor-pointer"
+            aria-label="Fechar"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="w-5 h-5"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+
+          <div>
+            <header class="mb-6 pr-8">
+              <h2 id="article-modal-title" class="text-2xl sm:text-3xl font-bold text-[#222] mb-2"></h2>
+              <p class="italic text-sm text-[#777] border-y border-neutral-200 py-2">
+                <span id="article-modal-date"></span> por
+                <span id="article-modal-author" class="font-semibold text-[#1abc9c]"></span>
+              </p>
+            </header>
+
+            <div class="prose max-w-none text-[#555] leading-relaxed space-y-4">
+              <p id="article-modal-content"></p>
+              <p>
+                O equilíbrio entre forma e função é fundamental para criar identidades memoráveis na web. Este artigo demonstra como uma composição visual calculada e uma paleta intencional conseguem guiar o leitor sem ruídos.
+              </p>
+              <p>
+                Com tecnologia moderna e estruturação semântica, todas as interações respondem de forma ágil, garantindo que o usuário encontre rapidamente o que procura em qualquer contexto de uso.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-neutral-200 flex justify-between items-center">
+              <button
+                type="button"
+                id="article-modal-close-btn"
+                class="px-6 py-2.5 bg-[#1c1c1c] text-white hover:bg-[#333] transition-colors font-bold text-sm tracking-wide cursor-pointer"
+              >
+                Fechar
+              </button>
+              <button
+                type="button"
+                id="article-modal-scroll-btn"
+                class="text-sm font-semibold text-[#3498db] hover:underline flex items-center gap-1 cursor-pointer"
+              >
+                <span>Rolar até esta publicação</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="w-4 h-4"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elements Preview Modal -->
+      <div
+        id="elements-modal"
+        class="hidden fixed inset-0 z-[10005] bg-black/75 flex items-center justify-center p-4 md:p-8"
+      >
+        <div
+          id="elements-modal-card"
+          class="bg-white text-[#444] max-w-3xl w-full max-h-[90vh] overflow-y-auto rounded-sm shadow-2xl p-6 sm:p-10 relative"
+        >
+          <div class="flex justify-between items-center mb-6 pb-4 border-b border-neutral-200">
+            <h2 class="text-2xl font-bold text-[#222]">Elementos do Binary</h2>
+            <button
+              type="button"
+              id="elements-modal-close-x"
+              class="text-neutral-500 hover:text-black p-1 cursor-pointer"
+              aria-label="Fechar"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-6 h-6"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="space-y-6 text-sm text-[#555]">
+            <section>
+              <h3 class="text-lg font-bold text-[#1abc9c] mb-2">Botões e Estilos</h3>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" class="px-6 py-2.5 bg-[#1abc9c] text-white font-bold text-xs uppercase tracking-wider">
+                  Especial Verde
+                </button>
+                <button type="button" class="px-6 py-2.5 bg-[#3498db] text-white font-bold text-xs uppercase tracking-wider">
+                  Especial Azul
+                </button>
+                <button type="button" class="px-6 py-2.5 bg-[#9b59b6] text-white font-bold text-xs uppercase tracking-wider">
+                  Especial Roxo
+                </button>
+                <button type="button" class="px-6 py-2.5 border-2 border-neutral-300 text-neutral-700 font-bold text-xs uppercase tracking-wider">
+                  Padrão Contornado
+                </button>
+              </div>
+            </section>
+
+            <section class="pt-4 border-t border-neutral-200">
+              <h3 class="text-lg font-bold text-[#3498db] mb-2">Tipografia e Paleta</h3>
+              <p class="leading-relaxed">
+                O template Binary utiliza a família <strong>Lato</strong> com pesos 300 (Light) e 700 (Bold),
+                alternando seções claras com seções invertidas em tons vívidos e modernos.
+              </p>
+            </section>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-neutral-200 text-right">
+            <button
+              type="button"
+              id="elements-modal-close-btn"
+              class="px-6 py-2 bg-[#1c1c1c] text-white font-bold text-sm tracking-wide cursor-pointer"
+            >
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating WhatsApp & Scroll-to-Top Stack -->
+      <div class="fixed bottom-6 right-5 sm:bottom-8 sm:right-7 z-[10000] flex flex-col items-center gap-6">
+        <!-- Botão Flutuante WhatsApp (sem número definido ainda e sem brilho) -->
+        <button
+          type="button"
+          data-scroll-target="contact"
+          aria-label="WhatsApp"
+          title="WhatsApp"
+          class="w-14 h-14 rounded-full bg-[#00b900] hover:bg-[#00a600] text-white shadow-md flex items-center justify-center transition-transform duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white cursor-pointer"
+        >
+          <svg viewBox="0 0 32 32" class="w-9 h-9" aria-hidden="true">
+            <path
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+              d="M16 4.5C9.649 4.5 4.5 9.649 4.5 16c0 2.18.606 4.218 1.658 5.955L4.6 27.4l5.61-1.472A11.44 11.44 0 0 0 16 27.5c6.351 0 11.5-5.149 11.5-11.5S22.351 4.5 16 4.5z"
+            />
+            <path
+              fill="#FFFFFF"
+              d="M21.45 18.88c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.41-1.49-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"
+            />
+          </svg>
+        </button>
+
+        <!-- Seta para Voltar ao Topo -->
+        <button
+          type="button"
+          data-scroll-top="true"
+          aria-label="Voltar ao topo"
+          title="Voltar ao topo"
+          class="w-11 h-11 rounded-full bg-[#1c1c1c]/90 hover:bg-[#1abc9c] text-white border border-white/25 shadow-lg flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1abc9c] cursor-pointer"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="w-5 h-5"
+            aria-hidden="true"
+          >
+            <path d="m5 12 7-7 7 7" />
+            <path d="M12 19V5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
