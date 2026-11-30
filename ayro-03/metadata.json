@@ -1,0 +1,6 @@
+{
+  "name": "Ayro Business Template",
+  "description": "Bootstrap 5 Business and Agency landing page clone with contact form, smooth scrolling, and complete original styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

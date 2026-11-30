@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayro Business Template</title>
+    <meta name="description" content="Bootstrap 5 Business and Agency landing page clone with contact form, smooth scrolling, and complete original styling." />
+    <meta property="og:title" content="Ayro Business Template" />
+    <meta property="og:description" content="Bootstrap 5 Business and Agency landing page clone with contact form, smooth scrolling, and complete original styling." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="shortcut icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <!--====== Bootstrap css ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!--====== Line Icons css ======-->
+    <link rel="stylesheet" href="assets/css/lineicons.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div>
+        <!--====== INÍCIO DA NAVBAR ======-->
+        <section class="navbar-area navbar-nine">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg">
+                  <a class="navbar-brand" href="#hero-area" data-section="hero-area">
+                    <div
+                      class="logo-placeholder"
+                      style="width: 130px; height: 40px; border: 1px dashed rgba(255, 255, 255, 0.4); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 13px; font-weight: 600; letter-spacing: 1px; background: rgba(255, 255, 255, 0.05);"
+                    >
+                      LOGO
+                    </div>
+                  </a>
+                  <button
+                    id="navbarToggler"
+                    class="navbar-toggler"
+                    type="button"
+                    aria-label="Alternar navegação"
+                    aria-expanded="false"
+                    aria-controls="navbarNine"
+                  >
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse sub-menu-bar" id="navbarNine">
+                    <ul class="navbar-nav me-auto">
+                      <li class="nav-item">
+                        <a class="page-scroll active" href="#hero-area" data-section="hero-area">
+                          Início
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#services" data-section="services">
+                          Serviços
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#contact" data-section="contact">
+                          Contato
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div
+                    id="desktopMenuContainer"
+                    class="navbar-btn d-none d-lg-inline-block"
+                    style="position: relative;"
+                  >
+                    <a
+                      id="desktopMenuBtn"
+                      class="menu-bar"
+                      href="#desktop-menu"
+                      aria-label="Alternar menu"
+                      aria-expanded="false"
+                      aria-controls="desktopMenuDropdown"
+                    >
+                      <i id="desktopMenuIcon" class="lni lni-menu"></i>
+                    </a>
+
+                    <div id="desktopMenuDropdown" class="desktop-menu-dropdown" hidden>
+                      <ul class="desktop-menu-list">
+                        <li class="nav-item">
+                          <a class="page-scroll active" href="#hero-area" data-section="hero-area">
+                            Início
+                          </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="page-scroll" href="#services" data-section="services">
+                            Serviços
+                          </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="page-scroll" href="#contact" data-section="contact">
+                            Contato
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--====== FIM DA NAVBAR ======-->
+
+        <!-- Início da Área do Cabeçalho (Hero) -->
+        <section id="hero-area" class="header-area header-eight">
+          <div class="hero-bg-wrapper" aria-hidden="true">
+            <img
+              src="assets/images/Retrato_Jur_dico_com_Balan_a_Dourada__1___1__65887c55.png"
+              alt=""
+              class="hero-bg-img active"
+            />
+            <img
+              src="assets/images/Retrato_jur_dico_com_balan_a_dourada__2___1__8741c835.png"
+              alt=""
+              class="hero-bg-img"
+            />
+            <div class="hero-bg-overlay"></div>
+          </div>
+          <div class="container hero-container-content">
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-md-12 col-12">
+                <div class="header-content">
+                  <h1>Excelência e Dedicação na Advocacia.</h1>
+                  <p>
+                    Oferecemos assessoria jurídica especializada e defesa intransigente dos seus
+                    direitos com rigor técnico, ética e compromisso absoluto com a justiça.
+                  </p>
+                  <div class="button">
+                    <a
+                      href="#contact"
+                      class="btn primary-btn"
+                      data-section="contact"
+                    >
+                      Começar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Fim da Área do Cabeçalho (Hero) -->
+
+        <!--====== INÍCIO DA SEÇÃO SOBRE ======-->
+        <section class="about-area about-five">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-6 col-12 order-2 order-lg-1">
+                <div class="about-image-five">
+                  <svg
+                    class="shape"
+                    width="106"
+                    height="134"
+                    viewBox="0 0 106 134"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle cx="1.66654" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="1.66654" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.3333" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.3333" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.3333" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.3333" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="16.333" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="30.9998" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6665" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="30.9998" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6665" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="30.9998" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6665" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="30.9998" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6665" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="31" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="74.6668" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="45.6665" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="89.3333" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.3333" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="1.66679" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.3333" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="16.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.3333" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="31.0001" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.3333" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="45.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="60.3335" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="88.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="117.667" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="74.6668" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="103" r="1.66667" fill="#DADADA" />
+                    <circle cx="60.333" cy="132" r="1.66667" fill="#DADADA" />
+                    <circle cx="104" cy="132" r="1.66667" fill="#DADADA" />
+                  </svg>
+                  <img
+                    src="assets/images/download__22__354f0d3b.jfif"
+                    alt="sobre"
+                    style="width: 100%; aspect-ratio: 507 / 495; object-fit: cover; object-position: center 15%;"
+                  />
+                </div>
+              </div>
+              <div class="col-lg-6 col-12 order-1 order-lg-2">
+                <div class="about-five-content">
+                  <h6 class="small-title text-lg">NOSSA HISTÓRIA</h6>
+                  <h2 class="main-title fw-bold">Nossa equipe traz experiência e conhecimento</h2>
+                  <div class="about-five-tab">
+                    <nav>
+                      <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                        <button
+                          class="nav-link active"
+                          type="button"
+                          role="tab"
+                          aria-selected="true"
+                          data-tab="who"
+                        >
+                          Quem Somos
+                        </button>
+                        <button
+                          class="nav-link"
+                          type="button"
+                          role="tab"
+                          aria-selected="false"
+                          data-tab="vision"
+                        >
+                          Nossa Visão
+                        </button>
+                        <button
+                          class="nav-link"
+                          type="button"
+                          role="tab"
+                          aria-selected="false"
+                          data-tab="history"
+                        >
+                          Nossa História
+                        </button>
+                      </div>
+                    </nav>
+                    <div class="tab-content" id="nav-tabContent">
+                      <div class="tab-pane fade show active" role="tabpanel" data-tab-panel="who">
+                        <p>
+                          É um fato estabelecido há muito tempo que um leitor será distraído pelo conteúdo legível de uma página
+                          ao olhar para o seu layout. O objetivo de usar Lorem Ipsum é que ele tem uma distribuição mais ou menos normal
+                          de letras, parecendo um inglês legível.
+                        </p>
+                        <p>
+                          Existem muitas variações de passagens de Lorem Ipsum disponíveis, mas a maioria sofreu alterações de alguma forma.
+                        </p>
+                      </div>
+                      <div class="tab-pane fade" role="tabpanel" data-tab-panel="vision" hidden>
+                        <p>
+                          Nossa visão é liderar o mercado através da inovação e excelência em serviços digitais, proporcionando
+                          valor real para nossos clientes e parceiros ao redor do mundo.
+                        </p>
+                        <p>
+                          Focamos em resultados mensuráveis e na criação de experiências digitais que realmente impactam positivamente
+                          a vida das pessoas.
+                        </p>
+                      </div>
+                      <div class="tab-pane fade" role="tabpanel" data-tab-panel="history" hidden>
+                        <p>
+                          Fundada com o propósito de inovar, nossa história é marcada por desafios superados e grandes conquistas.
+                          Desde o início, buscamos ser referência em qualidade e comprometimento.
+                        </p>
+                        <p>
+                          Hoje, orgulhamo-nos de nossa trajetória e da confiança depositada por cada um de nossos clientes.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--====== FIM DA SEÇÃO SOBRE ======-->
+
+        <!-- ===== Início da Área de Serviços ===== -->
+        <section id="services" class="services-area services-eight">
+          <!--====== Início do Título da Seção ======-->
+          <div class="section-title-five">
+            <div class="container">
+              <div class="row">
+                <div class="col-12">
+                  <div class="content">
+                    <h6>Serviços</h6>
+                    <h2 class="fw-bold">Nossos Melhores Serviços</h2>
+                    <p>
+                      Existem muitas variações de passagens de Lorem Ipsum disponíveis,
+                      mas a maioria sofreu alterações de alguma forma.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--====== Fim do Título da Seção ======-->
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-capsule"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>Design Atualizado</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-bootstrap"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>Bootstrap 5 Sólido</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-shortcode"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>+100 Componentes</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-dashboard"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>Otimizado para Velocidade</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-layers"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>Totalmente Customizável</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="single-services">
+                  <div class="service-icon">
+                    <i class="lni lni-reload"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4>Atualizações Regulares</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, adipscing elitr, sed diam nonumy
+                      eirmod tempor ividunt labor dolore magna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ===== Fim da Área de Serviços ===== -->
+
+        <!-- ========================= contact-section start ========================= -->
+        <section id="contact" class="contact-section">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-xl-8 col-lg-10 col-12">
+                <div class="contact-form-wrapper">
+                  <div class="row">
+                    <div class="col-xl-10 col-lg-8 mx-auto">
+                      <div class="section-title text-center">
+                        <span> Entre em Contato </span>
+                        <h2>Pronto para Começar?</h2>
+                        <p>
+                          At vero eos et accusamus et iusto odio dignissimos ducimus
+                          quiblanditiis praesentium
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    id="formStaticNotice"
+                    class="text-center py-5 my-4"
+                    role="status"
+                    style="background-color: #f8fafc; border-radius: 12px; border: 1px solid #cbd5e1; padding: 30px;"
+                    hidden
+                  >
+                    <div
+                      style="width: 60px; height: 60px; border-radius: 50%; background-color: #155bd5; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto 16px;"
+                    >
+                      <i class="lni lni-envelope"></i>
+                    </div>
+                    <h3 style="color: #1d1d1d; font-weight: bold; margin-bottom: 8px;">
+                      Formulário Validado
+                    </h3>
+                    <p style="color: #4d4d4d; max-width: 500px; margin: 0 auto 20px;">
+                      Os dados preenchidos foram validados localmente. Por ser uma página estática sem servidor (backend), configure um serviço externo como Formspree, FormSubmit ou EmailJS no formulário para receber os envios por e-mail.
+                    </p>
+                    <button
+                      id="formResetNoticeBtn"
+                      type="button"
+                      class="btn primary-btn rounded-full"
+                    >
+                      Voltar ao Formulário
+                    </button>
+                  </div>
+
+                  <form id="contactForm" class="contact-form">
+                    <div class="row">
+                      <div class="col-md-6">
+                        <input
+                          type="text"
+                          name="name"
+                          id="name"
+                          placeholder="Nome"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <input
+                          type="email"
+                          name="email"
+                          id="email"
+                          placeholder="E-mail"
+                          required
+                        />
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-md-6">
+                        <input
+                          type="text"
+                          name="phone"
+                          id="phone"
+                          placeholder="Telefone"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <input
+                          type="text"
+                          name="subject"
+                          id="subject"
+                          placeholder="Assunto"
+                          required
+                        />
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <textarea
+                          name="message"
+                          id="message"
+                          placeholder="Digite sua mensagem"
+                          rows="5"
+                          required
+                        ></textarea>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="button text-center rounded-buttons">
+                          <button type="submit" class="btn primary-btn rounded-full">
+                            Enviar Mensagem
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================= contact-section end ========================= -->
+
+        <!-- ========================= map-section start ========================= -->
+        <section class="map-section map-style-9">
+          <div class="map-container">
+            <iframe
+              title="Google Map"
+              style="border: 0; height: 500px; width: 100%;"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3102.7887109309127!2d-77.44196278417968!3d38.95165507956235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDU3JzA2LjAiTiA3N8KwMjYnMjMuMiJX!5e0!3m2!1sen!2sbd!4v1545420879707"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+        <!-- ========================= map-section end ========================= -->
+
+        <!-- Início da Área do Rodapé -->
+        <footer class="footer-area footer-eleven">
+          <div class="footer-top">
+            <div class="container">
+              <div class="inner-content">
+                <div class="row justify-content-center">
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="footer-widget f-link">
+                      <h5>Soluções</h5>
+                      <ul>
+                        <li><a href="#" class="js-prevent-default">Marketing</a></li>
+                        <li><a href="#" class="js-prevent-default">Análise</a></li>
+                        <li><a href="#" class="js-prevent-default">Comércio</a></li>
+                        <li><a href="#" class="js-prevent-default">Insights</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <div class="footer-widget f-link">
+                      <h5>Suporte</h5>
+                      <ul>
+                        <li><a href="#" class="js-prevent-default">Documentação</a></li>
+                        <li><a href="#" class="js-prevent-default">Guias</a></li>
+                        <li><a href="#" class="js-prevent-default">Status da API</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+        <!-- Fim da Área do Rodapé -->
+
+        <!-- Botão flutuante do WhatsApp -->
+        <a
+          href="#"
+          class="whatsapp-btn js-prevent-default"
+          aria-label="Atendimento via WhatsApp"
+          title="WhatsApp"
+        >
+          <img
+            src="assets/images/download__15__38b8a972.jfif"
+            alt="WhatsApp"
+            class="whatsapp-icon-img"
+          />
+        </a>
+
+        <!-- Botão voltar ao topo -->
+        <a
+          id="scrollTopBtn"
+          href="#top"
+          class="scroll-top btn-hover"
+          style="display: none; align-items: center; justify-content: center; text-decoration: none;"
+          aria-label="Voltar ao topo"
+        >
+          <i class="lni lni-chevron-up"></i>
+        </a>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
