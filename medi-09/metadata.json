@@ -1,0 +1,6 @@
+{
+  "name": "LexCorp - Advocacia & Consultoria Jurídica",
+  "description": "Escritório de advocacia e consultoria jurídica de excelência, especializado em direito civil, empresarial, contratual e assessoria estratégica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
