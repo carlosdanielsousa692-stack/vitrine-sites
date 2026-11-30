@@ -1,0 +1,6 @@
+{
+  "name": "Acuas Brasil - Água Mineral & Entrega Rápida",
+  "description": "Distribuidora e purificadora de água mineral potável com entrega rápida em domicílio e empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
