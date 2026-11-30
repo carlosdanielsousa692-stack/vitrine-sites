@@ -1,0 +1,6 @@
+{
+  "name": "Start Landing Page",
+  "description": "Start é uma landing page moderna e responsiva para startups e empresas SaaS com apresentação de serviços e formulário de contato interativo em português do Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
