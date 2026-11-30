@@ -1,0 +1,6 @@
+{
+  "name": "Flat - Bootstrap 5 Template",
+  "description": "Página inicial com formulário de contato do template Flat, 100% fiel com navegação, animações e formulário funcional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

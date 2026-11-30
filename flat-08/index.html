@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flat - Bootstrap 5 Template</title>
+    <meta
+      name="description"
+      content="Página inicial com formulário de contato do template Flat, 100% fiel com navegação, animações e formulário funcional."
+    />
+    <meta property="og:title" content="Flat - Bootstrap 5 Template" />
+    <meta
+      property="og:description"
+      content="Página inicial com formulário de contato do template Flat, 100% fiel com navegação, animações e formulário funcional."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700;800;900&family=Heebo:wght@300;400;500;600;700;800;900&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- ========================= preloader start ========================= -->
+    <div id="preloader" class="preloader" style="opacity: 1; transition: opacity 0.3s ease-out;">
+      <div class="loader">
+        <div class="spinner">
+          <div class="spinner-container">
+            <div class="spinner-rotator">
+              <div class="spinner-left">
+                <div class="spinner-circle"></div>
+              </div>
+              <div class="spinner-right">
+                <div class="spinner-circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ========================= preloader end ========================= -->
+
+    <!-- ========================= hero-section-wrapper-2 start ========================= -->
+    <section id="home" class="hero-section-wrapper-2">
+      <!-- ========================= header-2 start ========================= -->
+      <header id="mainHeader" class="header header-2">
+        <div class="navbar-area">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg">
+                  <a
+                    class="navbar-brand"
+                    href="#home"
+                    data-scroll-target="home"
+                    title="Página Inicial"
+                  >
+                    <div
+                      style="
+                        width: 140px;
+                        height: 40px;
+                        border: 2px dashed #94a3b8;
+                        border-radius: 8px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: rgba(241, 245, 249, 0.85);
+                        color: #64748b;
+                        font-size: 12px;
+                        font-weight: 600;
+                        letter-spacing: 0.05em;
+                        text-transform: uppercase;
+                      "
+                    >
+                      <i class="lni lni-image" style="margin-right: 6px; font-size: 14px;"></i>
+                      Sua Logo
+                    </div>
+                  </a>
+                  <button
+                    id="navbarToggler"
+                    class="navbar-toggler"
+                    type="button"
+                    aria-controls="navbarSupportedContent2"
+                    aria-expanded="false"
+                    aria-label="Alternar navegação"
+                  >
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent2">
+                    <ul id="nav2" class="navbar-nav ml-auto">
+                      <li class="nav-item">
+                        <a class="page-scroll active" href="#home" data-scroll-target="home">
+                          Início
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#services" data-scroll-target="services">
+                          Serviços
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#about" data-scroll-target="about">
+                          Sobre
+                        </a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#contact" data-scroll-target="contact">
+                          Contato
+                        </a>
+                      </li>
+                    </ul>
+                    <a
+                      href="#contact"
+                      data-scroll-target="contact"
+                      class="button button-sm radius-10 d-none d-lg-flex"
+                    >
+                      Começar
+                    </a>
+                    <a
+                      href="#contact"
+                      data-scroll-target="contact"
+                      class="button button-sm radius-10 d-lg-none mobile-get-started"
+                    >
+                      Começar
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- ========================= header-2 end ========================= -->
+
+      <!-- ========================= hero-2 start ========================= -->
+      <div class="hero-section hero-style-2">
+        <img
+          src="assets/images/Retrato_jur_dico_com_balan_a_dourada__2___1__8741c835.png"
+          alt="Retrato jurídico com balança dourada"
+          class="hero-bg-img"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero-bg-overlay" aria-hidden="true"></div>
+        <div class="container hero-content-container">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <div class="hero-content-wrapper">
+                <h4>Soluções Digitais Modernas</h4>
+                <h2 class="mb-30">Design e Tecnologia para o Seu Negócio</h2>
+                <p class="mb-50">
+                  Desenvolvemos plataformas web exclusivas, responsivas e focadas na melhor experiência para seus clientes. Transforme sua presença online com alto desempenho e resultados.
+                </p>
+                <div class="buttons">
+                  <a
+                    href="#contact"
+                    data-scroll-target="contact"
+                    class="button button-lg radius-10"
+                  >
+                    Fale Conosco
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ========================= hero-2 end ========================= -->
+    </section>
+    <!-- ========================= hero-section-wrapper-2 end ========================= -->
+
+    <!-- ========================= feature style-2 start ========================= -->
+    <section id="services" class="feature-section feature-style-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="row">
+              <div class="col-xl-7 col-lg-10 col-md-9">
+                <div class="section-title mb-60">
+                  <h3 class="mb-15">O futuro do design começa aqui</h3>
+                  <p>
+                    Economize tempo e recursos com soluções digitais feitas sob medida que trazem resultados reais para a sua empresa.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6">
+                <div class="single-feature">
+                  <div class="icon">
+                    <i class="lni lni-vector"></i>
+                  </div>
+                  <div class="content">
+                    <h5 class="mb-25">Design Gráfico</h5>
+                    <p>
+                      Identidades visuais autênticas que destacam sua marca e atraem seu público-alvo com personalidade.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="single-feature">
+                  <div class="icon">
+                    <i class="lni lni-layers"></i>
+                  </div>
+                  <div class="content">
+                    <h5 class="mb-25">Design UI/UX</h5>
+                    <p>
+                      Interfaces intuitivas e limpas, centradas na usabilidade e na melhor jornada para seus usuários.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="single-feature">
+                  <div class="icon">
+                    <i class="lni lni-layout"></i>
+                  </div>
+                  <div class="content">
+                    <h5 class="mb-25">Web Design</h5>
+                    <p>
+                      Layouts modernos, responsivos e otimizados para converter visitantes em clientes em qualquer tela.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="single-feature">
+                  <div class="icon">
+                    <i class="lni lni-display"></i>
+                  </div>
+                  <div class="content">
+                    <h5 class="mb-25">Desenvolvimento Web</h5>
+                    <p>
+                      Aplicações robustas, rápidas e seguras desenvolvidas com as tecnologias mais modernas do mercado.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="feature-img">
+        <img
+          src="assets/images/Betto_Sabino_Fotografia_08536ad4.jfif"
+          alt="Recursos e Serviços"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </section>
+    <!-- ========================= feature style-2 end ========================= -->
+
+    <!-- ========================= about style-3 start ========================= -->
+    <section id="about" class="about-section about-style-3">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="about-image">
+              <img
+                src="assets/images/download__23__8da01677.jfif"
+                alt="Sobre nós"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-content-wrapper">
+              <div class="section-title mb-40">
+                <h3 class="mb-25">Transformando ideias em resultados concretos</h3>
+                <p>
+                  Nossa equipe combina paixão por design, tecnologia de ponta e planejamento estratégico para entregar experiências digitais completas. Acompanhamos cada etapa do projeto para garantir máxima qualidade, segurança e satisfação.
+                </p>
+              </div>
+              <a
+                href="#services"
+                data-scroll-target="services"
+                class="button button-lg radius-3"
+              >
+                Conhecer Serviços
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= about style-3 end ========================= -->
+
+    <!-- ========================= contact style-6 start ========================= -->
+    <section id="contact" class="contact-section contact-style-6">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-6 col-lg-7 col-md-10">
+            <div class="section-title text-center mb-50">
+              <h3 class="mb-15">Fale Conosco</h3>
+              <p>Preencha o formulário abaixo e entraremos em contato o mais breve possível.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10">
+            <div class="contact-form-wrapper">
+              <div
+                id="formSuccess"
+                class="p-4 mb-4"
+                style="
+                  display: none;
+                  border-radius: 10px;
+                  background-color: #e8f8f0;
+                  border: 1px solid #b7ebd1;
+                  color: #0f5132;
+                "
+              >
+                <h5 style="font-weight: 600; margin-bottom: 10px; color: #198754;">
+                  <i class="lni lni-checkmark-circle" style="margin-right: 8px; font-size: 20px;"></i>
+                  Mensagem Enviada com Sucesso!
+                </h5>
+                <p style="margin: 0; font-size: 15px; color: #274b3a; line-height: 1.6;">
+                  Obrigado, <strong id="successName"></strong>! Recebemos sua mensagem e entraremos em contato pelo telefone <strong id="successPhone"></strong> o mais rápido possível.
+                </p>
+                <button
+                  type="button"
+                  id="resetFormBtn"
+                  class="button button-sm radius-10 mt-3"
+                  style="font-size: 14px; height: 38px; cursor: pointer;"
+                >
+                  Enviar Outra Mensagem
+                </button>
+              </div>
+
+              <form id="contactForm" novalidate>
+                <div
+                  id="formError"
+                  class="p-3 mb-4"
+                  style="
+                    display: none;
+                    border-radius: 8px;
+                    background-color: #fef2f2;
+                    border: 1px solid #fecaca;
+                    color: #991b1b;
+                    font-size: 14px;
+                  "
+                >
+                  <i class="lni lni-warning" style="margin-right: 8px;"></i>
+                  <span id="formErrorText"></span>
+                </div>
+
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <label for="name">Nome</label>
+                      <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        class="form-input"
+                        placeholder="Seu nome completo"
+                        required
+                      />
+                      <i class="lni lni-user"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <label for="number">Telefone</label>
+                      <input
+                        type="tel"
+                        id="number"
+                        name="number"
+                        class="form-input"
+                        placeholder="(11) 98765-4321"
+                        required
+                      />
+                      <i class="lni lni-phone"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-input">
+                      <label for="message">Mensagem</label>
+                      <textarea
+                        name="message"
+                        id="message"
+                        class="form-input"
+                        placeholder="Conte um pouco sobre suas necessidades ou dúvidas..."
+                        rows="6"
+                        required
+                      ></textarea>
+                      <i class="lni lni-comments-alt"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="form-button text-center">
+                      <button
+                        type="submit"
+                        id="submitBtn"
+                        class="button radius-10"
+                        style="cursor: pointer;"
+                      >
+                        Enviar Mensagem <i class="lni lni-telegram-original"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= contact style-6 end ========================= -->
+
+    <!-- ========================= footer style-1 start ========================= -->
+    <footer class="footer footer-style-1">
+      <div class="container">
+        <div class="widget-wrapper">
+          <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="footer-widget">
+                <div class="logo">
+                  <a
+                    href="#home"
+                    data-scroll-target="home"
+                    title="Página Inicial"
+                  >
+                    <div
+                      style="
+                        width: 140px;
+                        height: 40px;
+                        border: 2px dashed #94a3b8;
+                        border-radius: 8px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: #ffffff;
+                        color: #64748b;
+                        font-size: 12px;
+                        font-weight: 600;
+                        letter-spacing: 0.05em;
+                        text-transform: uppercase;
+                      "
+                    >
+                      <i class="lni lni-image" style="margin-right: 6px; font-size: 14px;"></i>
+                      Sua Logo
+                    </div>
+                  </a>
+                </div>
+                <p class="desc">
+                  Soluções digitais inovadoras com foco em performance, usabilidade e resultados excepcionais para o seu negócio.
+                </p>
+                <ul class="socials">
+                  <li>
+                    <a href="#0" aria-label="Facebook">
+                      <i class="lni lni-facebook-filled"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#0" aria-label="Twitter">
+                      <i class="lni lni-twitter-filled"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#0" aria-label="Instagram">
+                      <i class="lni lni-instagram-filled"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#0" aria-label="LinkedIn">
+                      <i class="lni lni-linkedin-original"></i>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-2 offset-xl-1 col-lg-2 col-md-6 col-sm-6">
+              <div class="footer-widget">
+                <h6>Links Rápidos</h6>
+                <ul class="links">
+                  <li>
+                    <a href="#home" data-scroll-target="home">Início</a>
+                  </li>
+                  <li>
+                    <a href="#about" data-scroll-target="about">Sobre Nós</a>
+                  </li>
+                  <li>
+                    <a href="#services" data-scroll-target="services">Serviços</a>
+                  </li>
+                  <li>
+                    <a href="#contact" data-scroll-target="contact">Contato</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+              <div class="footer-widget">
+                <h6>Serviços</h6>
+                <ul class="links">
+                  <li>
+                    <a href="#services" data-scroll-target="services">Design Gráfico</a>
+                  </li>
+                  <li>
+                    <a href="#services" data-scroll-target="services">UI/UX Design</a>
+                  </li>
+                  <li>
+                    <a href="#services" data-scroll-target="services">Web Design</a>
+                  </li>
+                  <li>
+                    <a href="#services" data-scroll-target="services">Desenvolvimento Web</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6">
+              <div class="footer-widget">
+                <h6>Ajuda &amp; Suporte</h6>
+                <ul class="links">
+                  <li>
+                    <a href="#contact" data-scroll-target="contact">Central de Ajuda</a>
+                  </li>
+                  <li>
+                    <a href="#contact" data-scroll-target="contact">Atendimento Online</a>
+                  </li>
+                  <li>
+                    <a href="#contact" data-scroll-target="contact">Dúvidas Frequentes</a>
+                  </li>
+                  <li>
+                    <a href="#0">Termos e Condições</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-wrapper">
+          <p>
+            © <span id="currentYear">2026</span> Todos os direitos reservados. Desenvolvido com qualidade e tecnologia moderna.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- ========================= footer style-1 end ========================= -->
+
+    <!-- ========================= whatsapp-float start ========================= -->
+    <a
+      href="#0"
+      id="whatsappFloat"
+      class="whatsapp-float"
+      aria-label="WhatsApp"
+      title="WhatsApp"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 32 32"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.353.615 4.65 1.784 6.673L2.667 29.333l6.81-1.747a13.28 13.28 0 0 0 6.527 1.703h.006c7.363 0 13.323-5.973 13.323-13.337 0-3.562-1.387-6.912-3.904-9.43a13.244 13.244 0 0 0-9.425-3.855Zm0 24.394h-.005a11.06 11.06 0 0 1-5.636-1.541l-.404-.24-4.041 1.037 1.079-3.939-.264-.42a11.04 11.04 0 0 1-1.693-5.899c0-6.112 4.972-11.085 11.089-11.085 2.961 0 5.744 1.154 7.837 3.249a11.01 11.01 0 0 1 3.244 7.841c0 6.113-4.974 11.087-11.206 11.087Zm6.08-8.303c-.333-.167-1.972-.973-2.278-1.084-.305-.111-.528-.167-.75.167-.222.333-.861 1.084-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.654-.99-.884-1.659-1.975-1.854-2.309-.194-.333-.02-.513.146-.679.15-.15.333-.389.5-.583.167-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.65-.546-.562-.75-.572-.194-.01-.416-.012-.639-.012-.222 0-.583.083-.889.417-.306.333-1.167 1.14-1.167 2.779 0 1.639 1.195 3.223 1.361 3.445.167.222 2.351 3.59 5.696 5.034.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.972-.806 2.25-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.64-.389Z" />
+      </svg>
+    </a>
+    <!-- ========================= whatsapp-float end ========================= -->
+
+    <!-- ========================= scroll-top start ========================= -->
+    <a
+      href="#top"
+      id="scrollTopBtn"
+      class="scroll-top"
+      style="display: none; position: fixed; bottom: 30px; right: 30px; z-index: 999;"
+      aria-label="Voltar ao início"
+    >
+      <i class="lni lni-chevron-up"></i>
+    </a>
+    <!-- ========================= scroll-top end ========================= -->
+  </body>
+</html>
