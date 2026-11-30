@@ -1,0 +1,14 @@
+{
+  "name": "landing-page-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "rm -rf dist && mkdir -p dist && cp -r index.html style.css script.js assets dist/",
+    "lint": "node --check script.js"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}

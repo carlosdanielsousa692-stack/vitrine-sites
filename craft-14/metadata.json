@@ -1,0 +1,8 @@
+{
+  "name": "Craft - Landing Page para Startups",
+  "description": "Craft é um template de landing page moderno e responsivo para startups, com seções de alta conversão, banner hero, vitrine de serviços e formulário de contato interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

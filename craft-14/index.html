@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Craft - Landing Page para Startups</title>
+    <meta name="description" content="Craft é um template de landing page moderno e responsivo para startups, com seções de alta conversão, banner hero, vitrine de serviços e formulário de contato interativo." />
+    <meta property="og:title" content="Craft - Landing Page para Startups" />
+    <meta property="og:description" content="Craft é um template de landing page moderno e responsivo para startups, com seções de alta conversão, banner hero, vitrine de serviços e formulário de contato interativo." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/lineicons.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div
+      id="preloader"
+      class="preloader"
+      style="opacity: 1; display: block; transition: opacity 0.5s ease; pointer-events: all;"
+    >
+      <div class="preloader-inner">
+        <div class="preloader-icon">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+    <!-- /End Preloader -->
+
+    <!-- Start Header Area -->
+    <header id="mainHeader" class="header navbar-area">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-12">
+            <div class="nav-inner">
+              <!-- Start Navbar -->
+              <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="#home" data-scroll-to="home">
+                  <div class="logo-placeholder">[ LOGO ]</div>
+                </a>
+                <button
+                  id="mobileMenuBtn"
+                  class="navbar-toggler mobile-menu-btn"
+                  type="button"
+                  aria-controls="navbarSupportedContent"
+                  aria-expanded="false"
+                  aria-label="Alternar navegação"
+                >
+                  <span class="toggler-icon"></span>
+                  <span class="toggler-icon"></span>
+                  <span class="toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse sub-menu-bar" id="navbarSupportedContent">
+                  <ul id="nav" class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                      <a
+                        href="#home"
+                        class="nav-link-scroll active"
+                        data-target="home"
+                        data-scroll-to="home"
+                        aria-label="Alternar navegação"
+                      >
+                        Início
+                      </a>
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href="#services"
+                        class="nav-link-scroll"
+                        data-target="services"
+                        data-scroll-to="services"
+                        aria-label="Alternar navegação"
+                      >
+                        Serviços
+                      </a>
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href="#about"
+                        class="nav-link-scroll"
+                        data-target="about"
+                        data-scroll-to="about"
+                        aria-label="Alternar navegação"
+                      >
+                        Sobre
+                      </a>
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href="#consultoria"
+                        class="nav-link-scroll"
+                        data-target="consultoria"
+                        data-scroll-to="consultoria"
+                        aria-label="Alternar navegação"
+                      >
+                        Consultoria
+                      </a>
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href="#contact"
+                        data-open-contact-modal="true"
+                        aria-label="Alternar navegação"
+                      >
+                        Contato
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <!-- navbar collapse -->
+                <div class="button">
+                  <a href="#consultoria" data-scroll-to="consultoria" class="btn">
+                    Começar
+                  </a>
+                </div>
+              </nav>
+              <!-- End Navbar -->
+            </div>
+          </div>
+        </div>
+        <!-- row -->
+      </div>
+      <!-- container -->
+    </header>
+    <!-- End Header Area -->
+
+    <!-- Start Hero Area -->
+    <section class="hero-area" id="home">
+      <div class="hero-bg-media" aria-hidden="true">
+        <div class="hero-bg-frame">
+          <img
+            class="hero-bg-img is-active"
+            src="assets/images/hero-1.png"
+            alt="Retrato Jurídico com Balança Dourada"
+          />
+          <img
+            class="hero-bg-img"
+            src="assets/images/hero-2.png"
+            alt="Retrato Jurídico com Balança Dourada"
+          />
+        </div>
+        <div class="hero-bg-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5 col-md-12 col-12">
+            <div class="hero-content">
+              <h4 class="wow fadeInUp" data-wow-delay=".2s">Nós somos uma Agência Digital Criativa</h4>
+              <h1 class="wow fadeInUp" data-wow-delay=".4s">Conceitos Estratégicos para Negócios.</h1>
+              <p class="wow fadeInUp" data-wow-delay=".6s">
+                Invista seu troco em Bitcoin e economize com cripto para ganhar juros em tempo real.
+              </p>
+              <div class="button wow fadeInUp" data-wow-delay=".8s">
+                <a href="#about" data-scroll-to="about" class="btn">
+                  Descubra Mais
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Hero Area -->
+
+    <!-- Start Services Area -->
+    <div class="services section" id="services">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="section-title">
+              <h3 class="wow zoomIn" data-wow-delay=".2s">O que oferecemos</h3>
+              <h2 class="wow fadeInUp" data-wow-delay=".4s">Nossos Serviços</h2>
+              <p class="wow fadeInUp" data-wow-delay=".6s">
+                Existem muitas variações de passagens de Lorem Ipsum disponíveis, mas a maioria sofreu alterações de alguma forma.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".2s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-grid-alt"></i>
+              </div>
+              <h4 class="text-title">Design de Identidade de Marca</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-keyword-research"></i>
+              </div>
+              <h4 class="text-title">Marketing Digital</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".6s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-vector"></i>
+              </div>
+              <h4 class="text-title">Design e Desenvolvimento</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".2s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-book"></i>
+              </div>
+              <h4 class="text-title">Serviço de Consultoria de TI</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-cloud-network"></i>
+              </div>
+              <h4 class="text-title">Computação em Nuvem</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12 wow fadeInUp" data-wow-delay=".6s">
+            <div class="single-service">
+              <div class="main-icon">
+                <i class="lni lni-display-alt"></i>
+              </div>
+              <h4 class="text-title">Design Gráfico</h4>
+              <p>
+                Invista em Bitcoin regularmente ou economize com uma das maiores taxas de juros do mercado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Services Area -->
+
+    <!-- Start About Area -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 col-12">
+            <div
+              class="image wow fadeInLeft"
+              data-wow-delay=".2s"
+              style="width: 100%; aspect-ratio: 1440 / 1393; overflow: hidden; border-radius: 0;"
+            >
+              <img
+                src="assets/images/about.jpg"
+                alt="Sobre Nós"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center 40%; border-radius: 0; display: block;"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6 col-12">
+            <div class="content wow fadeInRight" data-wow-delay=".4s">
+              <h4>ECONOMIA DESCENTRALIZADA</h4>
+              <h2>Construímos uma plataforma para comprar e vender ações.</h2>
+              <p>
+                Gaste lutas reais de forma eficaz com liderança. Fórmulas reais e consolidadas para o seu pensamento. Qualidade e excelência em cada detalhe.
+              </p>
+              <div class="list">
+                <div class="single-list">
+                  <div class="list-icon">
+                    <i class="lni lni-checkmark"></i>
+                  </div>
+                  <h4>Marketing Digital</h4>
+                  <p>Qualidade e excelência em cada detalhe</p>
+                </div>
+                <div class="single-list">
+                  <div class="list-icon">
+                    <i class="lni lni-checkmark"></i>
+                  </div>
+                  <h4>Design Gráfico</h4>
+                  <p>Qualidade e excelência em cada detalhe</p>
+                </div>
+                <div class="single-list">
+                  <div class="list-icon">
+                    <i class="lni lni-checkmark"></i>
+                  </div>
+                  <h4>Serviço de Consultoria</h4>
+                  <p>Qualidade e excelência em cada detalhe</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End About Area -->
+
+    <!-- Start Consultancy Area -->
+    <section class="consultancy-area section" id="consultoria" style="background-color: #f9faff; padding: 64px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12">
+            <div class="section-title text-center" style="margin-bottom: 36px;">
+              <h3
+                class="wow zoomIn"
+                data-wow-delay=".2s"
+                style="color: #7E57FF; font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 12px;"
+              >
+                Atendimento Especializado
+              </h3>
+              <p
+                class="wow fadeInUp"
+                data-wow-delay=".4s"
+                style="max-width: 640px; margin: 0 auto; color: #727272; font-size: 16px; line-height: 26px;"
+              >
+                Preencha os dados abaixo para receber um diagnóstico personalizado e orientações práticas para impulsionar seus resultados.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10 col-12">
+            <div
+              class="consultancy-card"
+              style="background-color: #ffffff; border-radius: 16px; padding: 45px; box-shadow: 0 20px 45px rgba(8, 24, 40, 0.07); border: 1px solid #edf2f7;"
+            >
+              <div id="consultancySuccess" style="display: none; text-align: center; padding: 30px 15px;">
+                <div
+                  style="width: 70px; height: 70px; background-color: #e8f8f0; color: #2ecc71; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; font-size: 32px;"
+                >
+                  <i class="lni lni-checkmark"></i>
+                </div>
+                <h3 style="font-size: 26px; font-weight: 700; color: #081828; margin-bottom: 10px;">
+                  Solicitação Recebida com Sucesso!
+                </h3>
+                <p style="color: #727272; font-size: 16px; max-width: 480px; margin: 0 auto 25px; line-height: 26px;">
+                  Agradecemos pelo seu contato. Nossa equipe entrará em contato com você via WhatsApp ou telefone em até 24 horas.
+                </p>
+                <button
+                  type="button"
+                  id="consultancyResetBtn"
+                  class="btn"
+                  style="background-color: #7E57FF; color: #fff; border-radius: 30px; padding: 12px 32px; font-weight: 600; font-size: 15px; border: none; transition: all 0.3s ease;"
+                >
+                  Enviar Nova Mensagem
+                </button>
+              </div>
+
+              <form id="consultancyForm" novalidate>
+                <div class="row">
+                  <div class="col-md-6 col-12 mb-4">
+                    <label
+                      for="consultancyName"
+                      class="form-label"
+                      style="font-weight: 600; font-size: 14px; color: #081828; margin-bottom: 8px; display: block;"
+                    >
+                      Nome Completo *
+                    </label>
+                    <input
+                      id="consultancyName"
+                      name="name"
+                      type="text"
+                      required
+                      class="form-control"
+                      placeholder="Digite seu nome"
+                      style="border-radius: 10px; padding: 12px 16px; border: 1px solid #e2e8f0; font-size: 15px; width: 100%; transition: border-color 0.2s ease;"
+                    />
+                  </div>
+                  <div class="col-md-6 col-12 mb-4">
+                    <label
+                      for="consultancyPhone"
+                      class="form-label"
+                      style="font-weight: 600; font-size: 14px; color: #081828; margin-bottom: 8px; display: block;"
+                    >
+                      Telefone / WhatsApp *
+                    </label>
+                    <input
+                      id="consultancyPhone"
+                      name="phone"
+                      type="tel"
+                      required
+                      class="form-control"
+                      placeholder="(DDD) 90000-0000"
+                      style="border-radius: 10px; padding: 12px 16px; border: 1px solid #e2e8f0; font-size: 15px; width: 100%; transition: border-color 0.2s ease;"
+                    />
+                  </div>
+                </div>
+
+                <div class="col-12 mb-4">
+                  <label
+                    for="consultancyMessage"
+                    class="form-label"
+                    style="font-weight: 600; font-size: 14px; color: #081828; margin-bottom: 8px; display: block;"
+                  >
+                    Descreva sua necessidade ou objetivo *
+                  </label>
+                  <textarea
+                    id="consultancyMessage"
+                    name="message"
+                    required
+                    rows="4"
+                    class="form-control"
+                    placeholder="Conte-nos brevemente o que sua empresa busca e como podemos ajudar..."
+                    style="border-radius: 10px; padding: 12px 16px; border: 1px solid #e2e8f0; font-size: 15px; width: 100%; resize: vertical; transition: border-color 0.2s ease;"
+                  ></textarea>
+                </div>
+
+                <div
+                  id="consultancyError"
+                  class="mb-3"
+                  style="display: none; color: #e74c3c; font-size: 14px; font-weight: 500;"
+                >
+                  <i class="lni lni-warning" style="margin-right: 6px;"></i>
+                  <span id="consultancyErrorText">Por favor, preencha todos os campos obrigatórios (*).</span>
+                </div>
+
+                <div class="text-center" style="margin-top: 10px;">
+                  <button type="submit" class="btn consultancy-submit-btn">
+                    Solicitar Consultoria
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Consultancy Area -->
+
+    <!-- Start Footer Area -->
+    <footer class="footer section">
+      <!-- Start Footer Top -->
+      <div class="footer-top">
+        <div class="container">
+          <div class="inner-content">
+            <div class="row">
+              <div class="col-lg-6 col-md-6 col-12">
+                <!-- Single Widget -->
+                <div class="single-footer f-about">
+                  <div class="logo">
+                    <a href="#home" data-scroll-to="home">
+                      <div
+                        style="width: 130px; height: 40px; border: 2px dashed rgba(255,255,255,0.5); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 12px; font-weight: 600; letter-spacing: 1px; background-color: rgba(255,255,255,0.1);"
+                      >
+                        [ LOGO ]
+                      </div>
+                    </a>
+                  </div>
+                  <p>Tornando o mundo um lugar melhor através da construção de hierarquias elegantes.</p>
+                  <h4 class="social-title">Siga-nos em:</h4>
+                  <ul class="social">
+                    <li><a href="#facebook" data-prevent-default="true" aria-label="Facebook"><i class="lni lni-facebook-filled"></i></a></li>
+                    <li><a href="#instagram" data-prevent-default="true" aria-label="Instagram"><i class="lni lni-instagram"></i></a></li>
+                    <li><a href="#twitter" data-prevent-default="true" aria-label="Twitter"><i class="lni lni-twitter-original"></i></a></li>
+                    <li><a href="#linkedin" data-prevent-default="true" aria-label="LinkedIn"><i class="lni lni-linkedin-original"></i></a></li>
+                    <li><a href="#pinterest" data-prevent-default="true" aria-label="Pinterest"><i class="lni lni-pinterest"></i></a></li>
+                    <li><a href="#youtube" data-prevent-default="true" aria-label="YouTube"><i class="lni lni-youtube"></i></a></li>
+                  </ul>
+                </div>
+                <!-- End Single Widget -->
+              </div>
+              <div class="col-lg-6 col-md-6 col-12">
+                <!-- Single Widget -->
+                <div class="single-footer f-link">
+                  <h3>Soluções</h3>
+                  <ul>
+                    <li><a href="#services" data-scroll-to="services">Nossos Serviços</a></li>
+                    <li><a href="#consultoria" data-scroll-to="consultoria">Consultoria Estratégica</a></li>
+                    <li><a href="#services" data-scroll-to="services">Marketing &amp; Design</a></li>
+                    <li><a href="#services" data-scroll-to="services">Tecnologia &amp; Nuvem</a></li>
+                  </ul>
+                </div>
+                <!-- End Single Widget -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /End Footer Top -->
+      <!-- Start Copyright Area -->
+      <div class="copyright-area">
+        <div class="container">
+          <div class="inner-content">
+            <div class="row">
+              <div class="col-12 text-center">
+                <p class="copyright-text">© 2027 - Todos os Direitos Reservados</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- End Copyright Area -->
+    </footer>
+    <!-- /End Footer Area -->
+
+    <!-- ========================= scroll-top ========================= -->
+    <a href="#home" id="scrollTopBtn" class="scroll-top" style="display: none;">
+      <i class="lni lni-chevron-up"></i>
+    </a>
+
+    <!-- ========================= Contact / Lead Modal ========================= -->
+    <div
+      id="contactModal"
+      class="modal fade show"
+      tabindex="-1"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="contactModalTitle"
+      style="display: none; background-color: rgba(0, 0, 0, 0.65); backdrop-filter: blur(4px); z-index: 1050;"
+    >
+      <div class="modal-dialog modal-dialog-centered" style="max-width: 540px;">
+        <div
+          class="modal-content"
+          style="border-radius: 16px; overflow: hidden; border: none; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);"
+        >
+          <div
+            class="modal-header"
+            style="background-color: #7E57FF; color: #fff; padding: 20px 28px; border: none;"
+          >
+            <div>
+              <h5 id="contactModalTitle" class="modal-title modal-title-lg">
+                Solicite uma Consultoria
+              </h5>
+              <p style="color: rgba(255,255,255,0.85); font-size: 13px; margin: 4px 0 0;">
+                Preencha o formulário abaixo e entraremos em contato rapidamente.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              aria-label="Fechar"
+              data-close-contact-modal="true"
+              style="filter: brightness(0) invert(1); opacity: 0.8;"
+            ></button>
+          </div>
+
+          <div class="modal-body" style="padding: 28px;">
+            <div id="contactSuccess" style="display: none; text-align: center; padding: 30px 10px;">
+              <div
+                style="width: 64px; height: 64px; background-color: #e8f8f0; color: #2ecc71; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 32px;"
+              >
+                <i class="lni lni-checkmark"></i>
+              </div>
+              <h4 style="font-weight: 700; margin-bottom: 8px; color: #081828;">
+                Solicitação Recebida com Sucesso!
+              </h4>
+              <p style="color: #727272; font-size: 15px; line-height: 24px;">
+                Agradecemos pelo seu contato. Nossa equipe entrará em contato com você via WhatsApp ou telefone em até 24 horas.
+              </p>
+              <button
+                type="button"
+                id="contactSuccessCloseBtn"
+                class="btn"
+                style="margin-top: 20px; background-color: #7E57FF; color: #fff; border-radius: 30px; padding: 10px 28px; font-weight: 600; border: none; cursor: pointer;"
+              >
+                Fechar
+              </button>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label
+                  for="contactName"
+                  class="form-label"
+                  style="font-weight: 600; font-size: 13px; color: #081828; margin-bottom: 6px; display: block;"
+                >
+                  Nome Completo *
+                </label>
+                <input
+                  id="contactName"
+                  name="name"
+                  type="text"
+                  required
+                  class="form-control"
+                  placeholder="Digite seu nome"
+                  style="border-radius: 8px; padding: 11px 14px; border: 1px solid #e2e8f0; font-size: 14px; width: 100%;"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label
+                  for="contactPhone"
+                  class="form-label"
+                  style="font-weight: 600; font-size: 13px; color: #081828; margin-bottom: 6px; display: block;"
+                >
+                  Telefone / WhatsApp *
+                </label>
+                <input
+                  id="contactPhone"
+                  name="phone"
+                  type="tel"
+                  required
+                  class="form-control"
+                  placeholder="(DDD) 90000-0000"
+                  style="border-radius: 8px; padding: 11px 14px; border: 1px solid #e2e8f0; font-size: 14px; width: 100%;"
+                />
+              </div>
+
+              <div class="mb-3">
+                <label
+                  for="contactMessage"
+                  class="form-label"
+                  style="font-weight: 600; font-size: 13px; color: #081828; margin-bottom: 6px; display: block;"
+                >
+                  Descreva sua necessidade ou objetivo *
+                </label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  required
+                  rows="4"
+                  class="form-control"
+                  placeholder="Conte-nos brevemente o que sua empresa busca e como podemos ajudar..."
+                  style="border-radius: 8px; padding: 11px 14px; border: 1px solid #e2e8f0; font-size: 14px; width: 100%; resize: vertical;"
+                ></textarea>
+              </div>
+
+              <div
+                id="contactError"
+                class="mb-3"
+                style="display: none; color: #e74c3c; font-size: 13px; font-weight: 500;"
+              >
+                <i class="lni lni-warning" style="margin-right: 6px;"></i>
+                <span id="contactErrorText">Por favor, preencha todos os campos obrigatórios (*).</span>
+              </div>
+
+              <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 20px;">
+                <button
+                  type="button"
+                  class="btn"
+                  data-close-contact-modal="true"
+                  style="background-color: #f1f5f9; color: #475569; border-radius: 30px; padding: 10px 22px; font-weight: 500; font-size: 14px; border: none;"
+                >
+                  Cancelar
+                </button>
+                <button
+                  type="submit"
+                  class="btn"
+                  style="background-color: #7E57FF; color: #fff; border-radius: 30px; padding: 10px 24px; font-weight: 600; font-size: 14px; border: none; box-shadow: 0 4px 14px rgba(126, 87, 255, 0.35); display: inline-flex; align-items: center; gap: 8px; cursor: pointer;"
+                >
+                  <span>Solicitar Consultoria</span>
+                  <i class="lni lni-arrow-right"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
