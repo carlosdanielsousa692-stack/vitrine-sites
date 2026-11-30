@@ -1,0 +1,6 @@
+{
+  "name": "Smash - Business & Agency Template",
+  "description": "Modern business and agency landing page with working contact form, service showcase, interactive slider, and pricing plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
