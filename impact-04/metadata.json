@@ -1,0 +1,6 @@
+{
+  "name": "Impact - Soluções Empresariais",
+  "description": "Website institucional da Impact totalmente em Português (Brasil), com seções otimizadas e navegação responsiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
