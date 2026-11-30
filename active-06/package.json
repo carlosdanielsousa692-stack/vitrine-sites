@@ -1,0 +1,11 @@
+{
+  "name": "landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const root=process.cwd();const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.jfif':'image/jpeg','.svg':'image/svg+xml','.woff':'font/woff','.woff2':'font/woff2','.ico':'image/x-icon'};http.createServer((req,res)=>{const reqPath=decodeURIComponent((req.url||'/').split('?')[0]);const rel=reqPath==='/'?'index.html':reqPath.replace(/^\\/+/, '');const filePath=path.resolve(root,rel);if(!filePath.startsWith(root+path.sep)&&filePath!==path.join(root,'index.html')){res.writeHead(403);return res.end('Forbidden');}fs.readFile(filePath,(err,data)=>{if(err){res.writeHead(404);return res.end('Not Found');}const ext=path.extname(filePath).toLowerCase();res.writeHead(200,{'Content-Type':mime[ext]||'application/octet-stream'});res.end(data);});}).listen(3000,'0.0.0.0',()=>console.log('Static server running on http://0.0.0.0:3000'));\"",
+    "build": "node --check script.js",
+    "lint": "node --check script.js",
+    "start": "npm run dev"
+  }
+}
