@@ -1,0 +1,6 @@
+{
+  "name": "Law Firm - Lawyer and Law Firm Website",
+  "description": "Professional law firm and attorney website template featuring practice areas, team profiles, client testimonials, and consultation case evaluation contact form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
