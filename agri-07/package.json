@@ -1,0 +1,15 @@
+{
+  "name": "agriculture-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "node --check script.js"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}

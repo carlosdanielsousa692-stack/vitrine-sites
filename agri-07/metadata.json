@@ -1,0 +1,6 @@
+{
+  "name": "AgriCulture - Agricultura Orgânica & Sustentável",
+  "description": "Portal oficial da AgriCulture com produtos orgânicos frescos, serviços agrícolas especializados, depoimentos e blog do campo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
