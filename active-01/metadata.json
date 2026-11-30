@@ -1,0 +1,6 @@
+{
+  "name": "Active - Corporate & Business Website",
+  "description": "A clean, modern, and responsive corporate business website built with the Active template.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
