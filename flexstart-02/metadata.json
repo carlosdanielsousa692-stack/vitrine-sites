@@ -1,0 +1,6 @@
+{
+  "name": "FlexStart - Bootstrap Startup Template",
+  "description": "Página inicial do FlexStart em português brasileiro com seções limpas e formulário de contato funcional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

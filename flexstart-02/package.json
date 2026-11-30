@@ -1,0 +1,11 @@
+{
+  "name": "flexstart-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const root=process.cwd();const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.jfif':'image/jpeg','.svg':'image/svg+xml','.woff':'font/woff','.woff2':'font/woff2','.json':'application/json'};const p=parseInt(process.env.PORT||'3000',10);http.createServer((req,res)=>{let u;try{u=decodeURIComponent((req.url||'/').split('?')[0]);}catch{res.writeHead(400);return res.end('Bad Request');}const rel=u==='/'?'index.html':u.replace(/^\\/+/,'');const f=path.resolve(root,rel);if(f!==root&&!f.startsWith(root+path.sep)){res.writeHead(403);return res.end('Forbidden');}fs.readFile(f,(e,d)=>{if(e){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':m[path.extname(f).toLowerCase()]||'application/octet-stream'});res.end(d);});}).listen(p,'0.0.0.0',()=>console.log('Static server running at http://0.0.0.0:'+p));\" --",
+    "start": "npm run dev",
+    "build": "node -e \"console.log('Static site ready (HTML5/CSS3/Vanilla JS)')\"",
+    "lint": "node --check script.js"
+  }
+}
