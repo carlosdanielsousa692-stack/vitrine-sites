@@ -1,0 +1,520 @@
+/* ==========================================================================
+   Correção da Barra de Navegação (Desktop e Mobile)
+   Garante visibilidade total dos links e comportamento consistente
+   ========================================================================== */
+
+.collapse,
+.navbar-collapse,
+.navbar-collapse.collapse,
+.navbar-collapse.show {
+  visibility: visible !important;
+}
+
+/* Links da navegação no Desktop */
+.header.header-6 .navbar-nav {
+  display: flex !important;
+  align-items: center !important;
+  margin-bottom: 0 !important;
+  padding-left: 0 !important;
+  list-style: none !important;
+}
+
+.header.header-6 .navbar-nav .nav-item {
+  position: relative !important;
+  display: inline-block !important;
+  margin: 0 4px !important;
+}
+
+.header.header-6 .navbar-nav .nav-item a {
+  cursor: pointer !important;
+  color: #323450 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  display: inline-block !important;
+  padding: 8px 18px !important;
+  border-radius: 30px !important;
+  border: 1px solid transparent !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease-out 0s !important;
+  line-height: 1.5 !important;
+}
+
+.header.header-6 .navbar-nav .nav-item a:hover,
+.header.header-6 .navbar-nav .nav-item a.active {
+  color: #2F80ED !important;
+  border-color: #2F80ED !important;
+  background-color: rgba(47, 128, 237, 0.06) !important;
+}
+
+/* Regras específicas para Desktop (>= 992px) */
+@media (min-width: 992px) {
+  .header.header-6 .navbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .header.header-6 .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto !important;
+    flex-grow: 1 !important;
+    align-items: center !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .header.header-6 .navbar-toggler {
+    display: none !important;
+  }
+
+  .header.header-6 .navbar-nav {
+    flex-direction: row !important;
+    margin-left: auto !important;
+  }
+}
+
+/* Regras específicas para Mobile e Tablet (< 992px) */
+@media (max-width: 991px) {
+  .header.header-6 .navbar {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  .header.header-6 .navbar-toggler {
+    display: block !important;
+    cursor: pointer !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .header.header-6 .navbar-collapse {
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    background-color: #ffffff !important;
+    padding: 16px 20px !important;
+    border-radius: 12px !important;
+    box-shadow: 0px 15px 35px rgba(50, 52, 80, 0.18) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    z-index: 9999 !important;
+    transition: all 0.3s ease-in-out !important;
+  }
+
+  .header.header-6 .navbar-collapse:not(.show) {
+    display: none !important;
+  }
+
+  .header.header-6 .navbar-collapse.show {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .header.header-6 .navbar-collapse .navbar-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 8px !important;
+    padding: 6px 0 !important;
+  }
+
+  .header.header-6 .navbar-collapse .navbar-nav .nav-item {
+    width: 100% !important;
+    margin: 2px 0 !important;
+  }
+
+  .header.header-6 .navbar-collapse .navbar-nav .nav-item a {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 16px !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    color: #323450 !important;
+  }
+
+  .header.header-6 .navbar-collapse .navbar-nav .nav-item a.active {
+    background-color: #2F80ED !important;
+    color: #ffffff !important;
+    border-color: #2F80ED !important;
+  }
+}
+
+/* Uniformizar altura dos cards de especialidades para que fiquem todos do mesmo tamanho */
+.feature-style-5 .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.feature-style-5 .single-feature {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* ==========================================================================
+   Seção Hero com Duas Imagens em Tela Cheia (Cabeça e Corpo Completos)
+   ========================================================================== */
+.hero-section-wrapper-5 .header {
+  position: sticky !important;
+  top: 0 !important;
+  background: #ffffff !important;
+  z-index: 99 !important;
+  box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+.hero-section-wrapper-5 .hero-style-5 {
+  position: relative !important;
+  background-color: #121214 !important;
+  background-image: none !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-container-foreground {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper {
+  padding: 70px 0 !important;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper h2 {
+  color: #ffffff !important;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper p {
+  color: rgba(255, 255, 255, 0.85) !important;
+  padding-right: 0 !important;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-slide-img {
+  opacity: 0;
+  transition: opacity 0.9s ease-in-out;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-slide-img.is-active {
+  opacity: 1;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-slide-controls {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-slide-dot {
+  width: 34px;
+  height: 6px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-section-wrapper-5 .hero-style-5 .hero-slide-dot.active {
+  width: 48px;
+  background: #2F80ED;
+}
+
+@media (min-width: 992px) {
+  .hero-section-wrapper-5 .hero-style-5 {
+    min-height: max(calc(100vh - 82px), min(56.25vw, 820px));
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-media {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-media .hero-slide-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: 78% top;
+    display: block;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      rgba(12, 12, 14, 0.92) 0%,
+      rgba(12, 12, 14, 0.78) 32%,
+      rgba(12, 12, 14, 0.42) 48%,
+      rgba(12, 12, 14, 0) 64%
+    );
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-section-wrapper-5 .hero-style-5 {
+    min-height: calc(100vh - 74px);
+    min-height: calc(100svh - 74px);
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-container-foreground {
+    width: 100%;
+    padding-top: 220px;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper {
+    padding: 0 0 54px !important;
+    text-align: left;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-media {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-color: #121214;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-media .hero-slide-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: 83% top;
+    display: block;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-bg-overlay {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: linear-gradient(
+      180deg,
+      rgba(12, 12, 14, 0) 0%,
+      rgba(12, 12, 14, 0.14) 36%,
+      rgba(12, 12, 14, 0.78) 66%,
+      rgba(12, 12, 14, 0.96) 100%
+    );
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-slide-controls {
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section-wrapper-5 .hero-style-5 .hero-container-foreground {
+    padding-top: 200px;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper h2 {
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    margin-bottom: 12px !important;
+  }
+
+  .hero-section-wrapper-5 .hero-style-5 .hero-content-wrapper p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 18px !important;
+  }
+}
+
+/* ==========================================================================
+   Seção Sobre: Retrato Completo Mantendo o Tamanho da Imagem Anterior (559px)
+   ========================================================================== */
+.about-style-4 .about-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-style-4 .about-content-wrapper {
+    padding-left: 16px;
+    padding-right: 12px;
+  }
+
+  .about-style-4 .about-image {
+    justify-content: center;
+    margin-top: 0 !important;
+  }
+}
+
+.about-style-4 .about-image img {
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 559px !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+  border-radius: 0 !important;
+  box-shadow: 0 20px 45px rgba(50, 52, 80, 0.14);
+}
+
+/* ==========================================================================
+   Margens originais do template e espaçamento vertical entre seções
+   ========================================================================== */
+.mb-15 {
+  margin-bottom: 15px !important;
+}
+
+.mb-25 {
+  margin-bottom: 25px !important;
+}
+
+.mb-30 {
+  margin-bottom: 30px !important;
+}
+
+.mb-50 {
+  margin-bottom: 40px !important;
+}
+
+.mb-60 {
+  margin-bottom: 45px !important;
+}
+
+.feature-style-5 {
+  padding: 60px 0 30px !important;
+}
+
+.feature-style-5 .single-feature {
+  margin-bottom: 30px !important;
+}
+
+.about-style-4 {
+  padding: 60px 0 45px !important;
+}
+
+.contact-style-3 {
+  padding: 60px 0 50px !important;
+}
+
+.footer-style-4 {
+  padding-top: 55px !important;
+}
+
+.footer-style-4 .widget-wrapper .footer-widget {
+  margin-bottom: 30px !important;
+}
+
+/* ==========================================================================
+   Espaço reservado (Retângulo) para futura Logo
+   ========================================================================== */
+.logo-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 42px;
+  background-color: #f0f2f5;
+  border: 2px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #64748b;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.footer-widget .logo .logo-placeholder {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   Botão Flutuante do WhatsApp (acima da seta de voltar ao topo)
+   ========================================================================== */
+.scroll-top {
+  z-index: 98 !important;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 98px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 98;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.45);
+}
+
+.whatsapp-float svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================================================================
+   Alertas do Formulário de Contato
+   ========================================================================== */
+.contact-alert-success {
+  background: #e8f8f0;
+  border-color: #27ae60;
+  color: #1e824c;
+}
+
+.contact-alert-success .lni-checkmark-circle {
+  font-size: 3rem;
+  color: #27ae60;
+}
+
+.contact-alert-success .alert-heading {
+  color: #1e824c;
+}
+
+.contact-alert-error {
+  background: #fdf2f2;
+  border-color: #e74c3c;
+  color: #c0392b;
+}
+
+.contact-alert-info {
+  background: #eef6ff;
+  border-color: #2F80ED;
+  color: #1d4ed8;
+}
+
+.contact-form-wrapper .form-button .button.is-submitting {
+  opacity: 0.7;
+  cursor: wait;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Nova - Soluções Digitais",
+  "description": "Landing page moderna e responsiva com formulário de contato interativo em português do Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "nova-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page estática em HTML5, CSS3 e JavaScript puro",
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.jfif':'image/jpeg','.woff':'font/woff','.woff2':'font/woff2','.json':'application/json'};http.createServer((req,res)=>{const u=decodeURIComponent((req.url||'/').split('?')[0]);const rel=u==='/'?'index.html':u.replace(/^\\/+/, '');const p=path.resolve(process.cwd(),rel);if(!p.startsWith(process.cwd())||!fs.existsSync(p)||fs.statSync(p).isDirectory()){res.writeHead(404);return res.end('Not Found');}const ext=path.extname(p).toLowerCase();res.writeHead(200,{'Content-Type':m[ext]||'application/octet-stream'});fs.createReadStream(p).pipe(res);}).listen(3000,'0.0.0.0',()=>console.log('Static preview running at http://0.0.0.0:3000'));\"",
+    "build": "node --check script.js",
+    "lint": "node --check script.js"
+  }
+}
