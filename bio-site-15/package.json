@@ -1,0 +1,13 @@
+{
+  "name": "advocacia-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node -e \"import('fs').then(fs=>{fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','style.css','script.js'])fs.copyFileSync(f,'dist/'+f);fs.cpSync('assets','dist/assets',{recursive:true});console.log('Static build complete');})\"",
+    "lint": "node --check script.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
